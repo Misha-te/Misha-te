@@ -5,8 +5,6 @@ CS & Statistics @ Macalester College '29 · St. Paul, MN
 - 🌍 Born in **South Sudan**, raised in **Kenya** , now building at **Macalester College**
 
 
-🔗 **[View my portfolio →](https://misha-te.github.io/Personal-Portofolio-Website/)**
----
 
 ## 📈 GitHub Analytics
 
