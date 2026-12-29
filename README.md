@@ -2,15 +2,6 @@
 # Hi, I'm Misha 👋
 CS & Statistics @ Macalester College '29 · St. Paul, MN
 
-
-
-## 📈 GitHub Analytics
-
-A snapshot of my activity and coding footprint — contributions, streaks, and most-used languages.
-
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Misha-te&theme=tokyonight)
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misha-te&bg_color=0d1117&color=58a6ff&line=00bfff&point=00bfff&area=true&area_color=003366&hide_border=true">
 </p>
