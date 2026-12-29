@@ -1,7 +1,7 @@
 # Hi, I'm Misha 👋
 CS & Statistics @ Macalester College '29 · St. Paul, MN
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/Personal-Portofolio-Website/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/)
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misha-te&bg_color=0d1117&color=58a6ff&line=00bfff&point=00bfff&area=true&area_color=003366&hide_border=true">
@@ -67,7 +67,7 @@ focus       = ["Machine Learning", "Software Engineering", "Data Science"]
 
 <i>Let's connect, collaborate, and learn from each other — the best ideas grow when they're shared.</i>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/Personal-Portofolio-Website/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ngina%20Awan-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/ngina-awan-62b1b9283/)
 [![Email](https://img.shields.io/badge/Email-mawan%40macalester.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mawan@macalester.edu)
 [![Gmail](https://img.shields.io/badge/Gmail-abramngina%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abramngina@gmail.com)
