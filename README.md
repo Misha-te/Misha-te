@@ -1,6 +1,7 @@
-
 # Hi, I'm Misha 👋
 CS & Statistics @ Macalester College '29 · St. Paul, MN
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/Personal-Portofolio-Website/)
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Misha-te&bg_color=0d1117&color=58a6ff&line=00bfff&point=00bfff&area=true&area_color=003366&hide_border=true">
@@ -25,7 +26,7 @@ focus       = ["Machine Learning", "Software Engineering", "Data Science"]
 ![NumPy](https://img.shields.io/badge/-NumPy-000000?style=for-the-badge&logo=NumPy)
 ![Pandas](https://img.shields.io/badge/-Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=Flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Streamlit](https://img.shields.io/badge/-Streamlit-000000?style=for-the-badge&logo=Streamlit&logoColor=FF4B4B)
 
 **Tools & Environments**
 
@@ -75,4 +76,3 @@ focus       = ["Machine Learning", "Software Engineering", "Data Science"]
 ---
 
 *Open to internships and research opportunities*
-
