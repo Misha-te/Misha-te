@@ -8,7 +8,7 @@ CS & Statistics @ Macalester College '29 · St. Paul, MN
 
 A snapshot of my activity and coding footprint — contributions, streaks, and most-used languages.
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Misha-te&show_icons=true&theme=tokyonight)
+
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Misha-te&theme=tokyonight)
 
 <p align="center">
